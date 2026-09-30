@@ -10,6 +10,7 @@ const SENDER_NAME = "아차사고 발굴";
 const SAFETY_HEAD_EMAILS = [
   "ctjzzang99@slc.or.kr", // 안전관리자
   "ksk3075@slc.or.kr", // 실장님
+  "thwjd1530@slc.or.kr", // 본인
 ];
 
 // 부서별 담당자 이메일 매핑 — "조치 요청(부서 배정)" 신고일 때, 해당 부서 관리감독자·안전담당자에게 같이 발송됩니다.
