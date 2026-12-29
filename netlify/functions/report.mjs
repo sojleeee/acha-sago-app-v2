@@ -12,7 +12,6 @@ const SAFETY_HEAD_EMAILS = [
   "ksk3075@slc.or.kr", // 실장님
   "thwjd1530@slc.or.kr", // 본인
   "kwh098@slc.or.kr", // 감사실
-
 ];
 
 // 부서별 담당자 이메일 매핑 — "조치 요청(부서 배정)" 신고일 때, 해당 부서 관리감독자·안전담당자에게 같이 발송됩니다.
